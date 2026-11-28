@@ -18,7 +18,7 @@ Report bugs to nvansluis@gmail.com
 
 Below is a screenshot that shows what the report will look like if sent by e-mail.
 
-![Screenshot of the actual report](/assets/screenshot-01.png "Screenhot 01")
+![Screenshot of the actual report](/assets/screenshot-02.png "Screenhot 01")
 
 ### Settings
 In the script, there is a section named 'User Options'. These options should be modified to reflect your setup.
